@@ -1,0 +1,12 @@
+{
+  "name": "javaquest-smarttech-arena",
+  "version": "2.0.0",
+  "description": "Smart Tech Collaborative Full-Stack LeetCode-Style Java Exam & Q&A Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
